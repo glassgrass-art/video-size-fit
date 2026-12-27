@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/sizefit.py
+!/desktop.py
+!/test_sizefit.py
+!/Start-Windows.cmd
